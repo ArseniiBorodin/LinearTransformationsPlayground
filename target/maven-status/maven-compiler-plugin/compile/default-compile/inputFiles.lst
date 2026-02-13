@@ -1,0 +1,12 @@
+/Users/arseniy/Documents/UniversalMatrixPlayground 3/src/main/java/app/MainApp.java
+/Users/arseniy/Documents/UniversalMatrixPlayground 3/src/main/java/app/math/dim2/Mat2.java
+/Users/arseniy/Documents/UniversalMatrixPlayground 3/src/main/java/app/math/dim2/Vec2.java
+/Users/arseniy/Documents/UniversalMatrixPlayground 3/src/main/java/app/math/dim3/Mat3.java
+/Users/arseniy/Documents/UniversalMatrixPlayground 3/src/main/java/app/math/dim3/Vec3.java
+/Users/arseniy/Documents/UniversalMatrixPlayground 3/src/main/java/app/render/Arrow.java
+/Users/arseniy/Documents/UniversalMatrixPlayground 3/src/main/java/app/render/Camera2D.java
+/Users/arseniy/Documents/UniversalMatrixPlayground 3/src/main/java/app/render/Camera3D.java
+/Users/arseniy/Documents/UniversalMatrixPlayground 3/src/main/java/app/render/Renderer2D.java
+/Users/arseniy/Documents/UniversalMatrixPlayground 3/src/main/java/app/render/Renderer3D.java
+/Users/arseniy/Documents/UniversalMatrixPlayground 3/src/main/java/app/ui/MatrixPanel.java
+/Users/arseniy/Documents/UniversalMatrixPlayground 3/src/main/java/app/ui/PlaygroundView.java
